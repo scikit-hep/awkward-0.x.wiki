@@ -4,7 +4,7 @@ _(The "init" doneness includes all properties; "mask" and "fancy" must allow for
 
 |                    | init | type | str | tuple | int | slice | mask | fancy | iter | ufunc |
 |:-------------------|:-----|:-----|:----|:------|:----|:------|:-----|:------|:-----|:------|
-| JaggedArray        |    ✔ |    ✔ |     |     ✔ |   ✔ |       |      |       |      |       |
+| JaggedArray        |    ✔ |    ✔ |     |     ✔ |   ✔ |     ✔ |      |       |      |       |
 | ByteJaggedArray    |      |      |     |       |     |       |      |       |      |       |
 | Table              |      |      |     |       |     |       |      |       |      |       |
 | NamedTable         |      |      |     |       |     |       |      |       |      |       |
