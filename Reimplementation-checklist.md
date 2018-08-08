@@ -5,17 +5,17 @@ _(The "init" doneness includes all properties; "mask" and "fancy" must allow for
 |                    | init | type | str | tuple | int | slice | mask | fancy | iter | ufunc |
 |:-------------------|:-----|:-----|:----|:------|:----|:------|:-----|:------|:-----|:------|
 | JaggedArray        |    ✔ |    ✔ |     |     ✔ |   ✔ |     ✔ |    ✔ |     ✔ |      |       |
-| ByteJaggedArray    |      |      |     |       |     |       |      |       |      |       |
 | Table              |      |      |     |       |     |       |      |       |      |       |
-| NamedTable         |      |      |     |       |     |       |      |       |      |       |
 | ChunkedArray       |      |      |     |       |     |       |      |       |      |       |
 | PartitionedArray   |      |      |     |       |     |       |      |       |      |       |
-| AppendableArray    |      |      |     |       |     |       |      |       |      |       |
 | IndexedArray       |      |      |     |       |     |       |      |       |      |       |
-| ByteIndexedArray   |      |      |     |       |     |       |      |       |      |       |
-| IndexedMaskedArray |      |      |     |       |     |       |      |       |      |       |
 | UnionArray         |      |      |     |       |     |       |      |       |      |       |
 | MaskedArray        |      |      |     |       |     |       |      |       |      |       |
+| ByteJaggedArray    |      |      |     |       |     |       |      |       |      |       |
+| NamedTable         |      |      |     |       |     |       |      |       |      |       |
+| AppendableArray    |      |      |     |       |     |       |      |       |      |       |
+| ByteIndexedArray   |      |      |     |       |     |       |      |       |      |       |
+| IndexedMaskedArray |      |      |     |       |     |       |      |       |      |       |
 | BitMaskedArray     |      |      |     |       |     |       |      |       |      |       |
 | VirtualArray       |      |      |     |       |     |       |      |       |      |       |
 | VirtualObjectArray |      |      |     |       |     |       |      |       |      |       |
