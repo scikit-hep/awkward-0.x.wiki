@@ -2,7 +2,7 @@ After removing `__setitem__` (0.0.3 → 0.0.4), I want to make a clean sweep thr
 
 |                    | init | type | str | tuple | int | slice | mask | fancy | iter | ufunc |
 |:-------------------|:-----|:-----|:----|:------|:----|:------|:-----|:------|:-----|:------|
-| JaggedArray        |    ✔ |    ✔ |     |     ✔ |   ✔ |     ✔ |    ✔ |     ✔ |      |       |
+| JaggedArray        |    ✔ |    ✔ |     |     ✔ |   ✔ |     ✔ |    ✔ |     ✔ |    ✔ |     ✔ |
 | Table              |      |      |     |       |     |       |      |       |      |       |
 | ChunkedArray       |      |      |     |       |     |       |      |       |      |       |
 | PartitionedArray   |      |      |     |       |     |       |      |       |      |       |
