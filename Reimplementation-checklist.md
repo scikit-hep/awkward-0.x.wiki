@@ -4,19 +4,19 @@ After removing `__setitem__` (0.0.3 → 0.0.4), I want to make a clean sweep thr
 |:-------------------|:-----|:-----|:------|:----|:------|:-----|:------|:-----|:------|
 | JaggedArray        |    ✔ |    ✔ |     ✔ |   ✔ |     ✔ |    ✔ |     ✔ |    ✔ |     ✔ |
 | Table              |    ✔ |    ✔ |     ✔ |   ✔ |     ✔ |    ✔ |     ✔ |    ✔ |     ✔ |
+| VirtualObjectArray |      |      |       |     |       |      |       |      |       |
 | ChunkedArray       |      |      |       |     |       |      |       |      |       |
 | PartitionedArray   |      |      |       |     |       |      |       |      |       |
 | IndexedArray       |      |      |       |     |       |      |       |      |       |
 | UnionArray         |      |      |       |     |       |      |       |      |       |
 | MaskedArray        |      |      |       |     |       |      |       |      |       |
-| ByteJaggedArray    |      |      |       |     |       |      |       |      |       |
-| NamedTable         |      |      |       |     |       |      |       |      |       |
+| ByteJaggedArray    |    ✔ |    ✔ |     ✔ |   ✔ |     ✔ |    ✔ |     ✔ |    ✔ |     ✔ |
+| NamedTable         |    ✔ |    ✔ |     ✔ |   ✔ |     ✔ |    ✔ |     ✔ |    ✔ |     ✔ |
 | AppendableArray    |      |      |       |     |       |      |       |      |       |
 | ByteIndexedArray   |      |      |       |     |       |      |       |      |       |
 | IndexedMaskedArray |      |      |       |     |       |      |       |      |       |
 | BitMaskedArray     |      |      |       |     |       |      |       |      |       |
 | VirtualArray       |      |      |       |     |       |      |       |      |       |
-| VirtualObjectArray |      |      |       |     |       |      |       |      |       |
 | SparseArray        |      |      |       |     |       |      |       |      |       |
 
 Possible `__getitem__` index types: str (`ArrayType` commutes with `TableType`), int, tuple (beware of the first item being a slice!), array of booleans (mask) or integers (fancy). It can be evaluated to Numpy in all cases except `ChunkedArray.__getitem__`, where it should be left as chunked assuming the chunks line up.
