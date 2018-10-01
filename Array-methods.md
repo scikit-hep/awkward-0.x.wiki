@@ -7,10 +7,11 @@ All arrays (should) have the following methods:
    * `empty_like`, `zeros_like`, `ones_like` with overrides passed to `copy`
    * read/write properties for all representations
    * `type` for the awkward Type
-   * `__len__`, `shape`
+   * `__len__`, `shape` for the Numpy shape
    * `dtype` for the nearest Numpy approximation (used by `__array__` when that's enabled)
    * `base` for resolving views
    * `_valid` for any checks before an access
+   * `_argfields` for checking arguments in a higher-order function
    * `__iter__` for iteration (optimization over `__getitem__`)
    * `__getitem__`
       * string-slice pass-through to Table
