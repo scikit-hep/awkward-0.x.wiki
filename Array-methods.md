@@ -24,9 +24,22 @@ All arrays (should) have the following methods:
       * with `tail` passed through
    * `__setitem__` pass-through to Table
    * `__array_ufunc__` handles Numpy ufuncs
-   * `any`, `all`, `count_nonzero`, `sum`, `prod`, `min`, `max` reduce
    * `concat` (classmethod) concatenates
    * `zip` (classmethod) builds a Table
    * `columns`, `allcolumns` pass-through to Table
    * `pandas` makes a DataFrame
+
+The superclass defines (subclasses may override):
+
+   * `__repr__`, `__str__` for standard representation
+   * `__array__` which is currently raising an exception so that I catch performance bugs
+   * `__iter__` if no optimization over `__getitem__` is needed
+   * `tolist` converts arrays to lists, Numpy numbers to Python numbers, Table.Rows to dicts
+   * `valid` returns True/False
+   * higher-order functions
+      * `apply`
+      * `filter`
+      * `maxby`
+      * `minby`
+
 
