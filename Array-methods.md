@@ -25,8 +25,8 @@ All arrays (should) have the following methods:
    * `__array_ufunc__` handles Numpy ufuncs
    * `any`, `all`, `count_nonzero`, `sum`, `prod`, `min`, `max` reduce
    * `argmin`, `argmax` pseudo-reduce
-   * `zip` (classmethod) builds a Table
    * `concat` (classmethod) concatenates
+   * `zip` (classmethod) builds a Table
    * `columns`, `allcolumns` pass-through to Table
    * `pandas` makes a DataFrame
 
