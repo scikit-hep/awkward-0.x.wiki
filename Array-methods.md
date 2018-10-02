@@ -2,7 +2,7 @@ All arrays (should) have the following methods:
 
    * constructor via the direct and most complete internal representation
    * classmethod constructors from different sets of information
-      * `fromiter`
+      * probably but not necessarily `fromiter`
    * `copy`, `deepcopy` with the same overloads as the constructor
    * `empty_like`, `zeros_like`, `ones_like` with overrides passed to `copy`
    * read/write properties for all representations
