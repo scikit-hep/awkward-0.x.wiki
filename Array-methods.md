@@ -22,7 +22,7 @@ All arrays (should) have the following methods:
       * mask array returns an array of the same type
       * index array returns an array of the same type
       * with `tail` passed through
-   * `__setitem__` pass-through to Table
+   * `__setitem__` and `__delitem__` pass-through to Table
    * `__array_ufunc__` handles Numpy ufuncs
    * `concat` (classmethod) concatenates
    * `columns`, `allcolumns` pass-through to Table
