@@ -21,7 +21,7 @@ Not all array types correspond to high-level types. Some exist to provide low-le
 | ObjectArray        |      | generates objects in an array upon access | **dtype=object** |
 | IndexedArray       |      | indexes elements of an array as a pointer by index position | **X** |
 | ByteIndexedArray   |      | indexes elements of an array as a pointer by byte position | **X** |
-| SparseArray        |      | represents an array storing only elements whose values is not a default value (such as zero) | **X** |
+| SparseArray        |      | represents an array storing only elements whose values is not a default value (such as zero); in a sense, the opposite of IndexedArray | **X** |
 | ChunkedArray       |      | logically concatenates discontiguous chunks into one big array; chunk sizes might be known or unknown; appendable | **X** |
 | VirtualArray       |      | generates an array upon first access, then caches | **X** |
 
