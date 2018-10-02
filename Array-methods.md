@@ -25,7 +25,6 @@ All arrays (should) have the following methods:
    * `__setitem__` pass-through to Table
    * `__array_ufunc__` handles Numpy ufuncs
    * `concat` (classmethod) concatenates
-   * `zip` (classmethod) builds a Table
    * `columns`, `allcolumns` pass-through to Table
    * `pandas` makes a DataFrame
 
