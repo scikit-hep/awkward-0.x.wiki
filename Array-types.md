@@ -7,7 +7,7 @@ The following are high-level types, i.e. distinguishable to users:
    * **Options:** tagged union of value or the singleton `numpy.ma.masked` (configurable). _(This is an idempotent sum type.)_
    * **Cross-references:** explicit call-outs when the contents of one array is a cousin or ancestor in the tree.
 
-Not all array types correspond to high-level types. Some exist to provide low-level features.
+Not all array types correspond to distinct high-level types. Some exist to provide low-level features.
 
 | Array type         | Done | Purpose | Type |
 |:-------------------|:----:|:--------|:-----|
