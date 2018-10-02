@@ -10,11 +10,11 @@ The following are high-level types, i.e. distinguishable to users:
 Not all array types correspond to distinct high-level types. Some exist to provide low-level features.
 
 | Array type         | Done | Purpose | Type |
-|:-------------------|:----:|:--------|:-----|
+|:-------------------|:----:|:--------|:----:|
 | JaggedArray        |   ✓  | representing an array of different-length subarrays, indexed as elements | **[0, inf) → X** |
 | ByteJaggedArray    |   ✓  | representing an array of different-length subarrays, indexed as bytes | **[0, inf) → X** |
-| Table              |   ✓  | representing a table of different-typed columns; **mutable: columns can be added or removed** | **Table(x=X, y=Y)** |
-| UnionArray         |      | tagging and indexing elements in arrays to simulate a heterogeneous array | **Union([X, Y])** |
+| Table              |   ✓  | representing a table of different-typed columns; **mutable: columns can be added or removed** | **Table(X, Y)** |
+| UnionArray         |      | tagging and indexing elements in arrays to simulate a heterogeneous array | **Union(X, Y)** |
 | MaskedArray        |      | byte-masking elements of an array as N/A | **Option(X)** |
 | BitMaskedArray     |      | bit-masking elements of an array as N/A | **Option(X)** |
 | IndexedMaskedArray |      | indexes elements of an array as N/A or as a pointer | **Option(X)** |
