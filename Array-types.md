@@ -4,7 +4,7 @@ The following are high-level types, i.e. distinguishable to users:
    * **Jaggedness:** variable-size integer domains.
    * **Tables:** enumerated string domains corresponding to column names, which behaves like Numpy's recarray (though Tables do not need to be contiguous in memory or an array-of-structs like recarrays).
    * **Unions:** enumerated types in a tagged union, for polymorphism.
-   * **Options:** tagged union of value or the singleton `numpy.ma.masked`.
+   * **Options:** tagged union of value or the singleton `numpy.ma.masked` (configurable).
    * **Cross-references:** explicit call-outs when the contents of one array is a cousin or ancestor in the tree.
 
 Not all array types correspond to high-level types. Some exist to provide low-level features.
