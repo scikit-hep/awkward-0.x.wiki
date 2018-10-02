@@ -13,7 +13,7 @@ Not all array types correspond to distinct high-level types. Some exist to provi
 |:-------------------|:----:|:--------|:-----|
 | JaggedArray        |   ✓  | representing an array of different-length subarrays, indexed as elements | **[0, inf) → X** |
 | ByteJaggedArray    |   ✓  | representing an array of different-length subarrays, indexed as bytes | **[0, inf) → X** |
-| Table              |   ✓  | representing a table of different-typed columns | **Table(x=X, y=Y)** |
+| Table              |   ✓  | representing a table of different-typed columns; **mutable:** columns can be added or removed | **Table(x=X, y=Y)** |
 | UnionArray         |      | tagging and indexing elements in arrays to simulate a heterogeneous array | **Union([X, Y])** |
 | MaskedArray        |      | byte-masking elements of an array as N/A | **Option(X)** |
 | BitMaskedArray     |      | bit-masking elements of an array as N/A | **Option(X)** |
@@ -23,6 +23,7 @@ Not all array types correspond to distinct high-level types. Some exist to provi
 | ByteIndexedArray   |   ✓  | indexes elements of an array as a pointer by byte position | **X** |
 | SparseArray        |      | represents an array storing only elements whose values is not a default value (such as zero); in a sense, the opposite of IndexedArray | **X** |
 | ChunkedArray       |      | logically concatenates discontiguous chunks into one big array; chunk sizes might be known or unknown; appendable | **X** |
+| AppendableArray    |      | allocates array chunks to append or extend array; **mutable:** number of rows can grow | **X** |
 | VirtualArray       |      | generates an array upon first access, then caches | **X** |
 
 Any of the above can have `Methods` mixed-in from dataless classes (like Java Interfaces) to give them domain-specific behaviors, such as physics calculations.
