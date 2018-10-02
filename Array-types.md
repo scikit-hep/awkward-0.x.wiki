@@ -1,5 +1,3 @@
-Try out the data type descriptors [on Binder](https://mybinder.org/v2/gh/scikit-hep/awkward-array/0.0.4?filepath=binder%2Farray-types.ipynb) or see the [static notebook](https://github.com/scikit-hep/awkward-array/blob/master/binder/array-types.ipynb).
-
 The following are high-level types, i.e. distinguishable to users:
 
    * **Shapes and dtypes:** arrays are functions from fixed-size integer domains to dtypes (or to other such functions), as defined by Numpy.
@@ -11,18 +9,20 @@ The following are high-level types, i.e. distinguishable to users:
 
 Not all array types correspond to high-level types. Some exist to provide low-level features.
 
-| Array type         | Done | Purpose | High-level type |
-|:-------------------|:-----|:--------|:----------------|
-| IndexedArray       |      | indexing elements of an array as a pointer by index position | _(content)_ |
-| ByteIndexedArray   |      | indexing elements of an array as a pointer by byte position | _(content)_ |
-| SparseArray        |      | representing an array with only non-zero elements stored | _(content)_ |
-| ChunkedArray       |      | logically concatenating discontiguous but unknown-sized chunks into one big array (appendable) | _(content)_ |
-| VirtualArray       |      | generating an array upon first access | _(content)_ |
-| JaggedArray        |   ✓  | representing an array of different-length subarrays, indexed as elements | **[0, inf) → ...** |
-| ByteJaggedArray    |   ✓  | representing an array of different-length subarrays, indexed as bytes | **[0, inf) → ...** |
-| Table              |   ✓  | representing a table of different-typed columns | **TableType(...)** |
+| Array type         | Done | Purpose | Type |
+|:-------------------|:----:|:--------|:-----|
+| JaggedArray        |   ✓  | representing an array of different-length subarrays, indexed as elements | **[0, inf) → X** |
+| ByteJaggedArray    |   ✓  | representing an array of different-length subarrays, indexed as bytes | **[0, inf) → X** |
+| Table              |   ✓  | representing a table of different-typed columns | **TableType(X, Y, Z)** |
 | UnionArray         |      | tagging and indexing elements in arrays to simulate a heterogeneous array | **UnionType(...)** |
-| MaskedArray        |      | byte-masking elements of an array as N/A | **OptionType(X)** |
-| BitMaskedArray     |      | bit-masking elements of an array as N/A | **OptionType(X)** |
-| IndexedMaskedArray |      | indexing elements of an array as N/A or as a pointer | **OptionType(X)** |
-| VirtualObjectArray |      | generating objects in an array upon access | **dtype=object** |
+| MaskedArray        |      | byte-masking elements of an array as N/A | **Option(X)** |
+| BitMaskedArray     |      | bit-masking elements of an array as N/A | **Option(X)** |
+| IndexedMaskedArray |      | indexes elements of an array as N/A or as a pointer | **Option(X)** |
+| ObjectArray        |      | generates objects in an array upon access | **dtype=object** |
+| IndexedArray       |      | indexes elements of an array as a pointer by index position | _(content)_ |
+| ByteIndexedArray   |      | indexes elements of an array as a pointer by byte position | _(content)_ |
+| SparseArray        |      | represents an array storing only elements whose values is not a default value (such as zero) | _(content)_ |
+| ChunkedArray       |      | logically concatenates discontiguous chunks into one big array; chunk sizes might be known or unknown; appendable | _(content)_ |
+| VirtualArray       |      | generates an array upon first access, then caches | _(content)_ |
+
+Any of the above can have `Methods` mixed-in from dataless classes (like Java Interfaces).
