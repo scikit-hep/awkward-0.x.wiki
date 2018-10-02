@@ -2,8 +2,8 @@ The following are high-level types, i.e. distinguishable to users:
 
    * **Shapes and dtypes:** arrays are functions from fixed-size integer domains to dtypes (or to other such functions), as defined by Numpy.
    * **Jaggedness:** variable-size integer domains.
-   * **Tables:** enumerated string domains corresponding to column names, which behaves like Numpy's recarray (though Tables do not need to be contiguous in memory or an array-of-structs like recarrays).
-   * **Unions:** enumerated types in a tagged union, for polymorphism.
+   * **Tables:** enumerated string domains corresponding to column names, which behaves like Numpy's recarray (though Tables do not need to be contiguous in memory or an array-of-structs like recarrays). _This is a product type._
+   * **Unions:** enumerated types in a tagged union, for polymorphism. _This is a sum type._
    * **Options:** tagged union of value or the singleton `numpy.ma.masked` (configurable).
    * **Cross-references:** explicit call-outs when the contents of one array is a cousin or ancestor in the tree.
 
@@ -14,7 +14,7 @@ Not all array types correspond to high-level types. Some exist to provide low-le
 | JaggedArray        |   ✓  | representing an array of different-length subarrays, indexed as elements | **[0, inf) → X** |
 | ByteJaggedArray    |   ✓  | representing an array of different-length subarrays, indexed as bytes | **[0, inf) → X** |
 | Table              |   ✓  | representing a table of different-typed columns | **TableType(X, Y, Z)** |
-| UnionArray         |      | tagging and indexing elements in arrays to simulate a heterogeneous array | **UnionType(...)** |
+| UnionArray         |      | tagging and indexing elements in arrays to simulate a heterogeneous array | **UnionType(X, Y, Z)** |
 | MaskedArray        |      | byte-masking elements of an array as N/A | **Option(X)** |
 | BitMaskedArray     |      | bit-masking elements of an array as N/A | **Option(X)** |
 | IndexedMaskedArray |      | indexes elements of an array as N/A or as a pointer | **Option(X)** |
