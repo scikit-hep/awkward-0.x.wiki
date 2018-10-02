@@ -6,9 +6,9 @@ All arrays (should) have the following methods:
    * `copy`, `deepcopy` with the same overloads as the constructor
    * `empty_like`, `zeros_like`, `ones_like` with overrides passed to `copy`
    * read/write properties for all representations
-   * `type` for the awkward Type
-   * `__len__`, `shape` for the Numpy shape
    * `dtype` for the nearest Numpy approximation (used by `__array__` when that's enabled)
+   * `__len__`, `shape` for the Numpy shape
+   * `type` for the awkward Type
    * `base` for resolving views
    * `_valid` for any checks before an access
    * `_argfields` for checking arguments in a higher-order function
