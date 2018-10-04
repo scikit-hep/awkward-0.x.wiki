@@ -9,6 +9,10 @@ The following are high-level types, i.e. distinguishable to users:
 
 Not all array types correspond to distinct high-level types. Some exist to provide low-level features.
 
+Any of the above can have `Methods` mixed-in from dataless classes (like Java Interfaces) to give them domain-specific behaviors, such as physics calculations.
+
+Only two array types are mutable in the sense of changing data (not metadata): Tables, which can add/remove columns, and AppendableArray, which can append/extend data at the end of the array. All types have mutable metadata.
+
 | Array type         | Done | Purpose | Type |
 |:-------------------|:----:|:--------|:----:|
 | JaggedArray        |   ✓  | representing an array of different-length subarrays, indexed as elements | **[0, inf) → X** |
@@ -25,5 +29,3 @@ Not all array types correspond to distinct high-level types. Some exist to provi
 | ChunkedArray       |   ✓  | logically concatenates discontiguous chunks into one big array; chunk sizes might be known or unknown; appendable | **X** |
 | AppendableArray    |      | allocates array chunks to append or extend array; **mutable: number of rows can grow** | **X** |
 | VirtualArray       |      | generates an array upon first access, then caches | **X** |
-
-Any of the above can have `Methods` mixed-in from dataless classes (like Java Interfaces) to give them domain-specific behaviors, such as physics calculations.
