@@ -17,7 +17,7 @@ Not all array types correspond to distinct high-level types. Some exist to provi
 | UnionArray         |      | tagging and indexing elements in arrays to simulate a heterogeneous array | **Union(X, Y)** |
 | MaskedArray        |      | byte-masking elements of an array as N/A | **Option(X)** |
 | BitMaskedArray     |      | bit-masking elements of an array as N/A | **Option(X)** |
-| IndexedMaskedArray |      | indexes elements of an array as N/A or as a pointer | **Option(X)** |
+| IndexedMaskedArray |      | indexes elements of an array as N/A or as a pointer (content is sparse) | **Option(X)** |
 | ObjectArray        |   ✓  | generates objects in an array upon access | **dtype=object** |
 | IndexedArray       |   ✓  | indexes elements of an array as a pointer by index position | **X** |
 | ByteIndexedArray   |   ✓  | indexes elements of an array as a pointer by byte position | **X** |
