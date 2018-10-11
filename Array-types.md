@@ -28,4 +28,4 @@ Only two array types are mutable in the sense of changing data (not metadata): T
 | SparseArray        |   ✓  | represents an array storing only elements whose values is not a default value (such as zero); in a sense, the opposite of IndexedArray | X |
 | ChunkedArray       |   ✓  | logically concatenates discontiguous chunks into one big array; chunk sizes might be known or unknown; appendable | X |
 | AppendableArray    |   ✓  | allocates array chunks to append or extend a Numpy array; **mutable: number of rows can grow; restricted: Numpy content only** | X |
-| VirtualArray       |      | generates an array upon first access, then caches | X |
+| VirtualArray       |   ✓  | generates an array upon first access, then caches | X |
